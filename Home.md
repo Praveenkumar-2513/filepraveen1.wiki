@@ -3,4 +3,4 @@ Welcome to the filepraveen1 wiki!
 2. Create GitHub Account
 3. Create New repository
 4. Enter File name
-5. the File will Visible on Public
+5. The File will be Visible on Public
